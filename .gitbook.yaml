@@ -1,0 +1,17 @@
+structure:
+  readme: README.md
+  chapters:
+    - title: Функционал кнопок
+      chapters:
+        - title: 🏠 Главная панель
+          file: docs/buttons/home.md
+        - title: 👤 Профиль
+          file: docs/buttons/profile.md
+        - title: 📊 Статистика
+          file: docs/buttons/statistics.md
+        - title: 💼 Кошелек
+          file: docs/buttons/wallet.md
+        - title: ⚡ Торговля
+          file: docs/buttons/trading.md
+        - title: 🎯 Фильтры
+          file: docs/buttons/filters.md
